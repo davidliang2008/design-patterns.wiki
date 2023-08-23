@@ -2,6 +2,7 @@
 1. Provide an interface for creating families of related or dependent objects without specifying their concrete classes.
 2. A pattern for the creation of objects belonging to a family of classes. The specific object is determined at runtime.
 
+# Example #
 ### Interfaces ###
 ```c#
 public interface ISmartPhone { }
@@ -61,4 +62,5 @@ public class Program
 }
 ```
 
+# Live demo #
 https://dotnetfiddle.net/UgflZW
