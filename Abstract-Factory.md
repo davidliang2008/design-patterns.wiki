@@ -1,5 +1,6 @@
-# Definition #
-Provide an interface for creating families of related or dependent objects without specifying their concrete classes.
+# Definitions #
+1. Provide an interface for creating families of related or dependent objects without specifying their concrete classes.
+2. A pattern for the creation of objects belonging to a family of classes. The specific object is determined at runtime.
 
 ### Interfaces ###
 ```c#
